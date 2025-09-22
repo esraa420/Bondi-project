@@ -1,0 +1,187 @@
+:root{
+--dark-color:#19283f;
+--green-color:#33d1cc;
+ --section-color: #eff7fa;
+ --active-Button:#23e5e0bf;
+}
+body{
+      font-family: "Roboto", sans-serif;
+}
+/* start Navbar */
+.main-btn{
+      background: var(--active-Button);
+      color: white;
+}
+.main-btn:hover{
+      background-color: transparent;
+      color: var(--green-color);
+      border: 1px solid var(--active-Button);
+}
+.main-title::after{
+      content: "";
+      width: 120px;
+      height: 2px;
+      background-color: var(--green-color);
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+
+}
+.navbar{
+      background-color:var(--dark-color);
+}
+.navbar .navbar-nav .nav-link{
+      color: white;
+}
+.navbar .navbar-nav .nav-link.active,.navbar .navbar-nav .nav-link:focus,.navbar .navbar-nav .nav-link:hover{
+      color: var(--green-color);
+}
+.navbar .search{
+      border-left: 1px solid var(--green-color);
+}
+.navbar .search svg{
+      color: var(--green-color);
+}
+.navbar .navbar-toggler{
+      color:white;
+      font-size: 25px;
+}
+.navbar .navbar-toggler[aria-expanded="true"]{
+      border:1px solid var(--green-color);
+}
+/* end Navbar */
+/* start landing screen */
+.landing{
+      background-color: var(--dark-color);
+      min-height: calc(100vh - 72px);
+}
+/* end landing screen */ 
+ /* start features */
+.features .icon-holder{
+height: 200px;
+}
+.features .icon-holder svg{
+left: 50%;
+transform: translateX(-50%);
+}
+.features .icon-holder .number{
+font-size: 12rem;
+color: var(--section-color);
+
+}
+.features .icon-holder .icon{
+      color: var(--green-color);
+}
+.features .feat{
+      color:  #ffc400;
+}
+ /* end features */
+ /* start Portfolio */
+  .our-work{
+      background-color: var(--section-color);
+  }
+  .our-work ul .active{
+      background-color:var(--active-Button) ;
+      color: white;
+  }
+  .our-work ul li{
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+  }
+  .our-work ul li:not(.active):hover{
+      color: var(--active-Button);
+  }
+ 
+   .our-work .box{
+      padding: 5px;
+      overflow: hidden;
+      position: relative;
+   } 
+  .our-work .box::before{
+      content: attr(data-work);
+      position: absolute;
+      background-color:rgb(11 157 150 / 30%);
+;
+      width: calc(100% - 10px);
+      height: calc(100% - 10px);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      transition: 0.5s;
+      font-size: 1.2rem;
+      transform: translateX(calc(-100% - 5px));
+   }
+   .our-work .box:hover:before{
+      transform: translateX(0);
+   }
+ /* end Portfolio */
+ /* start Stuff */
+.Stuff .description{
+      max-width: 500px;
+ }
+ /* end Stuff */
+ /* start Team */
+ .team .title{
+      color: #ffc400;
+ }
+ .team {
+     background-color: var(--section-color);
+ }
+ .team .box h4 {
+      background-color:#1bb5c594;
+ }
+ /* end Team */
+  /* start techs */
+  /* end techs */
+  /* start Project */
+  .Project{
+      background-color: var(--dark-color);
+  }
+  /* end Project */
+  /* start Blog  */
+  /* end Blog  */
+  /* start Subscribe  */
+  .Subscribe{
+      background-color:#e2edf1 ;
+      color:#1c365f;
+  }
+  .Subscribe input{
+      border: none;
+      border-bottom: 2px solid white;
+      color: var(--dark-color);
+
+  }
+  .Subscribe input[type="text"]:focus{
+      outline: none;
+  } 
+  .Subscribe ::placeholder{
+      color: white;
+  }
+   .Subscribe input[type="submit"]{
+      background-color:#1c365f;
+      color: white;
+  } 
+   .Subscribe input[type="submit"]:hover{
+      background-color: transparent;
+      border: 1px solid #1c365f ;
+      color: #1c365f;
+   }
+  /* end Subscribe  */
+   /* start footer */
+   .footer{
+      background-color: var(--dark-color);
+   }
+   .footer .copyright > span {
+      color:var(--active-Button);
+   }
+    .footer .copyright div span {
+      color: #ffc400;
+    }
+     .footer .contact ul svg{
+      width:30px;
+      height: 25px;
+     }
+   /* start footer */
